@@ -1,7 +1,7 @@
 # NegotiateAI — Landing Page
 
 A dark, futuristic marketing site for **NegotiateAI**, built with React, TypeScript, Tailwind CSS,
-Framer Motion, and Lucide icons. Generated from the "Negotiate AI" hackathon deck (Team SYNCORE).
+Framer Motion, and Lucide icons. Generated from the "Negotiate AI".
 
 ## Sections
 
